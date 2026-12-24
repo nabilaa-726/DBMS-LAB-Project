@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact & Support - Smart Campus</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>Smart Campus Access Control System</h1>
+    <p>University Security and Access Management System</p>
+</header>
+
+<nav class="navbar">
+    <button class="menu-button" onclick="toggleMenu()">☰</button>
+    <div class="menu-links" id="menuLinks">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="features.html">Features</a>
+        <a href="contact.html">Contact & Support</a>
+        <a href="login.html">Access Portal</a>
+    </div>
+</nav>
+
+<div class="container">
+
+    <div class="section contact-hero">
+        <h2>Contact & Support</h2>
+        <p>Have questions or need assistance? We are here to help.</p>
+    </div>
+
+    <div class="contact-grid">
+
+        <div class="contact-card">
+            <h3>Project Information</h3>
+            <p>Smart Campus Access Control System</p>
+            <p>DBMS Lab Project</p>
+            <p>United International University</p>
+        </div>
+
+        <div class="contact-card">
+            <h3>Technical Support</h3>
+            <p>For access-related issues, card problems and system assistance, contact the campus security office.</p>
+        </div>
+
+    </div>
+
+    <div class="section">
+        <h2>Send a Message</h2>
+
+        <form class="contact-form">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" placeholder="Enter your name" required>
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="Enter your email" required>
+
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" placeholder="Enter subject" required>
+
+            <label for="message">Message</label>
+            <textarea id="message" rows="5" placeholder="Write your message" required></textarea>
+
+            <button type="submit">Send Message</button>
+        </form>
+    </div>
+
+</div>
+
+<footer class="main-footer">
+    <div class="footer-content">
+        <div class="footer-about">
+            <h3>Smart Campus Access Control System</h3>
+            <p>Making campus access smarter, safer and more efficient.</p>
+        </div>
+
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="features.html">Features</a>
+            <a href="contact.html">Contact & Support</a>
+            <a href="login.html">Access Portal</a>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>DBMS Lab Project | United International University</p>
+    </div>
+</footer>
+
+<script>
+function toggleMenu() {
+    document.getElementById("menuLinks").classList.toggle("show");
+}
+</script>
+
+</body>
+</html>

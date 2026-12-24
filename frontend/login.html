@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login - Smart Campus Access Control System</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Smart Campus Access Control System</h1>
+        <p>University Security and Access Management System</p>
+    </header>
+   
+
+<nav class="navbar">
+    <button class="menu-button" onclick="toggleMenu()">☰</button>
+
+    <div class="menu-links" id="menuLinks">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="features.html">Features</a>
+        <a href="contact.html">Contact & Support</a>
+        <a href="login.html">Access Portal</a>
+    </div>
+</nav>
+
+    <div class="container">
+
+        <div class="section login-section">
+
+            <h2>Login to Your Account</h2>
+
+            <p>Access your account securely</p>
+
+            <form>
+
+                <label for="username">Username</label>
+                <input type="text" id="username"
+                    placeholder="Enter your username" required>
+
+                <label for="role">Login As</label>
+
+                <select id="role" required>
+                    <option value="" selected disabled>Select Your Role</option>
+                    <option value="admin">Admin</option>
+                    <option value="student">Student</option>
+                    <option value="security">Security Officer</option>
+                </select>
+
+                <label for="password">Password</label>
+                <input type="password" id="password"
+                    placeholder="Enter your password" required>
+
+                <button type="submit">Login</button>
+
+                <p class="forgot-password">
+                    <a href="#">Forgot Password?</a>
+                </p>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <footer>
+        <p>DBMS Lab Project | United International University</p>
+    </footer>
+
+    <script>
+function toggleMenu() {
+    document.getElementById("menuLinks").classList.toggle("show");
+}
+</script>
+
+</body>
+</html>
