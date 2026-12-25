@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Missed Exit Request | Smart Campus</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Smart Campus Access Control System</h1>
+        <p>Student Missed-Exit Request</p>
+    </header>
+
+    <main class="container">
+
+        <h2>Request Exit Correction</h2>
+        <p>If you forgot to scan your RFID card while leaving campus, submit a request for security verification.</p>
+
+        <section class="admin-management">
+            <h3>Request Details</h3>
+
+            <form class="request-form">
+
+                <label for="student-id">Student ID</label>
+                <input type="text" id="student-id" name="student_id" placeholder="Enter your Student ID" required>
+
+                <label for="gate">Exit Gate</label>
+                <select id="gate" name="gate" required>
+                    <option value="">Select Gate</option>
+                    <option value="Main Gate">Main Gate</option>
+                    <option value="North Gate">North Gate</option>
+                    <option value="South Gate">South Gate</option>
+                </select>
+
+                <label for="exit-time">Estimated Exit Time</label>
+                <input type="datetime-local" id="exit-time" name="exit_time" required>
+
+                <label for="reason">Reason</label>
+                <textarea id="reason" name="reason" rows="4" placeholder="Explain why you missed the exit scan" required></textarea>
+
+                <button type="submit">Submit Request</button>
+
+            </form>
+        </section>
+
+        <a href="student-dashboard.html" class="back-button">
+            Back to Student Dashboard
+        </a>
+
+    </main>
+
+</body>
+</html>

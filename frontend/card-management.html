@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RFID Card Management | Smart Campus</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Smart Campus Access Control System</h1>
+        <p>RFID Card Management</p>
+    </header>
+
+    <main class="container">
+
+        <h2>Manage Campus Access Cards</h2>
+        <p>Monitor registered RFID cards and their status.</p>
+
+        <section class="access-summary">
+
+            <div class="dashboard-card">
+                <h3>Total Cards</h3>
+                <p>120</p>
+            </div>
+
+            <div class="dashboard-card">
+                <h3>Active Cards</h3>
+                <p>110</p>
+            </div>
+
+            <div class="dashboard-card">
+                <h3>Inactive Cards</h3>
+                <p>5</p>
+            </div>
+
+            <div class="dashboard-card">
+                <h3>Blocked Cards</h3>
+                <p>5</p>
+            </div>
+
+        </section>
+
+        <section class="access-table-section">
+            <h2>RFID Card Records</h2>
+
+            <div class="table-wrapper">
+                <table class="access-table">
+                    <thead>
+                        <tr>
+                            <th>Card ID</th>
+                            <th>Owner Name</th>
+                            <th>User ID</th>
+                            <th>Card Type</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>RFID001</td>
+                            <td>Rahim Ahmed</td>
+                            <td>2023001</td>
+                            <td>Student</td>
+                            <td class="allowed">Active</td>
+                        </tr>
+
+                        <tr>
+                            <td>RFID002</td>
+                            <td>Karim Hasan</td>
+                            <td>2023002</td>
+                            <td>Student</td>
+                            <td class="allowed">Active</td>
+                        </tr>
+
+                        <tr>
+                            <td>RFID003</td>
+                            <td>Abu Bakar</td>
+                            <td>ST001</td>
+                            <td>Staff</td>
+                            <td class="denied">Blocked</td>
+                        </tr>
+
+                        <tr>
+                            <td>RFID004</td>
+                            <td>Nusrat Jahan</td>
+                            <td>2023003</td>
+                            <td>Student</td>
+                            <td class="denied">Inactive</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <a href="admin-dashboard.html" class="back-button">
+            Back to Admin Dashboard
+        </a>
+
+    </main>
+
+</body>
+</html>

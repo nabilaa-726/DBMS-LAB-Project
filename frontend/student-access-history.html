@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Access History | Smart Campus</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Smart Campus Access Control System</h1>
+        <p>My Access History</p>
+    </header>
+
+    <main class="container">
+
+        <h2>My Access Records</h2>
+        <p>View your campus entry and exit activities.</p>
+
+        <section class="access-table-section">
+
+            <div class="table-wrapper">
+                <table class="access-table">
+                    <thead>
+                        <tr>
+                            <th>Log ID</th>
+                            <th>Gate</th>
+                            <th>Direction</th>
+                            <th>Decision</th>
+                            <th>Date & Time</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>L001</td>
+                            <td>Main Gate</td>
+                            <td>Entry</td>
+                            <td class="allowed">Allowed</td>
+                            <td>25 Dec 2026, 09:00 AM</td>
+                        </tr>
+
+                        <tr>
+                            <td>L002</td>
+                            <td>Main Gate</td>
+                            <td>Exit</td>
+                            <td class="allowed">Allowed</td>
+                            <td>25 Dec 2026, 01:30 PM</td>
+                        </tr>
+
+                        <tr>
+                            <td>L003</td>
+                            <td>North Gate</td>
+                            <td>Entry</td>
+                            <td class="denied">Denied</td>
+                            <td>24 Dec 2026, 10:15 AM</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </section>
+
+        <a href="student-dashboard.html" class="back-button">
+            Back to Student Dashboard
+        </a>
+
+    </main>
+
+</body>
+</html>

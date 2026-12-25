@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Security Alerts | Smart Campus</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Smart Campus Access Control System</h1>
+        <p>Security Alerts</p>
+    </header>
+
+    <main class="container">
+
+        <h2>Monitor Security Alerts</h2>
+        <p>Review suspicious activities detected by the campus access control system.</p>
+
+        <section class="access-summary">
+
+            <div class="dashboard-card">
+                <h3>Total Alerts</h3>
+                <p>15</p>
+            </div>
+
+            <div class="dashboard-card">
+                <h3>Pending Alerts</h3>
+                <p>5</p>
+            </div>
+
+            <div class="dashboard-card">
+                <h3>Reviewed Alerts</h3>
+                <p>8</p>
+            </div>
+
+            <div class="dashboard-card">
+                <h3>Critical Alerts</h3>
+                <p>2</p>
+            </div>
+
+        </section>
+
+        <section class="access-table-section">
+            <h2>Security Alert Records</h2>
+
+            <div class="table-wrapper">
+                <table class="access-table">
+                    <thead>
+                        <tr>
+                            <th>Alert ID</th>
+                            <th>Alert Type</th>
+                            <th>Card ID</th>
+                            <th>Gate</th>
+                            <th>Date & Time</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>A001</td>
+                            <td>Duplicate Entry Attempt</td>
+                            <td>RFID001</td>
+                            <td>Main Gate</td>
+                            <td>25 Dec 2026, 10:15 AM</td>
+                            <td class="denied">Pending</td>
+                        </tr>
+
+                        <tr>
+                            <td>A002</td>
+                            <td>Blocked Card Attempt</td>
+                            <td>RFID003</td>
+                            <td>North Gate</td>
+                            <td>25 Dec 2026, 11:30 AM</td>
+                            <td class="denied">Reviewed</td>
+                        </tr>
+
+                        <tr>
+                            <td>A003</td>
+                            <td>Unauthorized Access Attempt</td>
+                            <td>RFID005</td>
+                            <td>South Gate</td>
+                            <td>24 Dec 2026, 02:00 PM</td>
+                            <td class="denied">Pending</td>
+                        </tr>
+
+                        <tr>
+                            <td>A004</td>
+                            <td>Repeated Denied Scan</td>
+                            <td>RFID008</td>
+                            <td>Main Gate</td>
+                            <td>24 Dec 2026, 03:20 PM</td>
+                            <td class="allowed">Reviewed</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <a href="admin-dashboard.html" class="back-button">
+            Back to Admin Dashboard
+        </a>
+
+    </main>
+
+</body>
+</html>

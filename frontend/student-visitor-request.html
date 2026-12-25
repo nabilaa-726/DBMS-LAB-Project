@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visitor Request | Smart Campus</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Smart Campus Access Control System</h1>
+        <p>Student Visitor Request</p>
+    </header>
+
+    <main class="container">
+
+        <h2>Request a Visitor Pass</h2>
+        <p>Submit visitor details for campus access approval.</p>
+
+        <section class="admin-management">
+            <h3>Visitor Information</h3>
+
+            <form class="request-form">
+
+                <label for="visitor-name">Visitor Name</label>
+                <input type="text" id="visitor-name" name="visitor_name" placeholder="Enter visitor name" required>
+
+                <label for="visitor-phone">Visitor Contact Number</label>
+                <input type="tel" id="visitor-phone" name="visitor_phone" placeholder="Enter contact number" required>
+
+                <label for="purpose">Purpose of Visit</label>
+                <textarea id="purpose" name="purpose" rows="3" placeholder="Enter purpose of visit" required></textarea>
+
+                <label for="visit-date">Visit Date</label>
+                <input type="date" id="visit-date" name="visit_date" required>
+
+                <label for="gate">Preferred Gate</label>
+                <select id="gate" name="gate" required>
+                    <option value="">Select Gate</option>
+                    <option value="Main Gate">Main Gate</option>
+                    <option value="North Gate">North Gate</option>
+                    <option value="South Gate">South Gate</option>
+                </select>
+
+                <button type="submit">Submit Visitor Request</button>
+
+            </form>
+        </section>
+
+        <a href="student-dashboard.html" class="back-button">
+            Back to Student Dashboard
+        </a>
+
+    </main>
+
+</body>
+</html>

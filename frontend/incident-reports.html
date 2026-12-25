@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Incident Reports | Smart Campus</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Smart Campus Access Control System</h1>
+        <p>Security Incident Reports</p>
+    </header>
+
+    <main class="container">
+
+        <h2>Security Incidents</h2>
+        <p>Review and monitor reported campus security incidents.</p>
+
+        <section class="access-summary">
+            <div class="dashboard-cards">
+
+                <div class="dashboard-card">
+                    <h4>Total Incidents</h4>
+                    <p>12</p>
+                </div>
+
+                <div class="dashboard-card">
+                    <h4>Pending</h4>
+                    <p>4</p>
+                </div>
+
+                <div class="dashboard-card">
+                    <h4>Under Review</h4>
+                    <p>5</p>
+                </div>
+
+                <div class="dashboard-card">
+                    <h4>Resolved</h4>
+                    <p>3</p>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="access-table-section">
+            <h3>Incident Records</h3>
+
+            <div class="table-wrapper">
+                <table class="access-table">
+                    <thead>
+                        <tr>
+                            <th>Incident ID</th>
+                            <th>Incident Type</th>
+                            <th>Location</th>
+                            <th>Reported By</th>
+                            <th>Date</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>INC-001</td>
+                            <td>Unauthorized Access</td>
+                            <td>Main Gate</td>
+                            <td>Security Officer</td>
+                            <td>25-12-2026</td>
+                            <td class="denied">Pending</td>
+                        </tr>
+
+                        <tr>
+                            <td>INC-002</td>
+                            <td>Suspicious Activity</td>
+                            <td>North Gate</td>
+                            <td>Security Officer</td>
+                            <td>24-12-2026</td>
+                            <td>Under Review</td>
+                        </tr>
+
+                        <tr>
+                            <td>INC-003</td>
+                            <td>RFID Card Misuse</td>
+                            <td>Library Gate</td>
+                            <td>Admin</td>
+                            <td>23-12-2026</td>
+                            <td class="allowed">Resolved</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <a href="security-dashboard.html" class="back-button">
+            Back to Security Dashboard
+        </a>
+
+    </main>
+
+</body>
+</html>

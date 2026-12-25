@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visitor Management - Smart Campus</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="dashboard-header">
+    <h2>Smart Campus Access Control System</h2>
+    <h3>Visitor Management</h3>
+</header>
+
+<main class="dashboard-container">
+
+    <h2>Visitor Overview</h2>
+    <p>Manage visitor requests, approvals, and temporary access passes.</p>
+
+    <section class="access-summary">
+        <div class="dashboard-card">
+            <h3>Total Visitors</h3>
+            <p>25</p>
+        </div>
+
+        <div class="dashboard-card">
+            <h3>Pending Requests</h3>
+            <p>5</p>
+        </div>
+
+        <div class="dashboard-card">
+            <h3>Approved Visitors</h3>
+            <p>15</p>
+        </div>
+
+        <div class="dashboard-card">
+            <h3>Rejected Requests</h3>
+            <p>5</p>
+        </div>
+    </section>
+
+    <section class="access-table-section">
+        <h2>Visitor Requests</h2>
+
+        <div class="table-wrapper">
+            <table class="access-table">
+                <thead>
+                    <tr>
+                        <th>Request ID</th>
+                        <th>Visitor Name</th>
+                        <th>Host Name</th>
+                        <th>Purpose</th>
+                        <th>Visit Date</th>
+                        <th>Status</th>
+                        <th>Gate</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>V001</td>
+                        <td>Tanvir Ahmed</td>
+                        <td>Rahim Ahmed</td>
+                        <td>Meeting</td>
+                        <td>25 Dec 2026</td>
+                        <td class="allowed">Approved</td>
+                        <td>Main Gate</td>
+                    </tr>
+
+                    <tr>
+                        <td>V002</td>
+                        <td>Sadman Karim</td>
+                        <td>Karim Hasan</td>
+                        <td>Academic Work</td>
+                        <td>25 Dec 2026</td>
+                        <td class="denied">Rejected</td>
+                        <td>North Gate</td>
+                    </tr>
+
+                    <tr>
+                        <td>V003</td>
+                        <td>Nusrat Jahan</td>
+                        <td>Sumaiya Akter</td>
+                        <td>Personal Visit</td>
+                        <td>26 Dec 2026</td>
+                    
+                        <td class="pending">Pending</td>
+                        <td>South Gate</td>
+                    </tr>
+
+                    <tr>
+                        <td>V004</td>
+                        <td>Arif Hossain</td>
+                        <td>Rahim Ahmed</td>
+                        <td>Project Discussion</td>
+                        <td>26 Dec 2026</td>
+                        <td class="allowed">Approved</td>
+                        <td>Main Gate</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <a href="security-dashboard.html" class="back-button">
+        Back to Security Dashboard
+    </a>
+
+</main>
+
+</body>
+</html>

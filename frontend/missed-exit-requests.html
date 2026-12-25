@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Missed Exit Requests</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="dashboard-header">
+    <h2>Smart Campus Access Control System</h2>
+    <h3>Missed-Exit Requests</h3>
+</header>
+
+<main class="dashboard-container">
+
+    <h2>Missed-Exit Request Management</h2>
+    <p>Review requests from students who forgot to scan their RFID card while exiting.</p>
+
+    <section class="request-summary">
+
+        <div class="dashboard-card">
+            <h3>Total Requests</h3>
+            <p>12</p>
+        </div>
+
+        <div class="dashboard-card">
+            <h3>Pending Requests</h3>
+            <p>4</p>
+        </div>
+
+        <div class="dashboard-card">
+            <h3>Approved Requests</h3>
+            <p>6</p>
+        </div>
+
+        <div class="dashboard-card">
+            <h3>Rejected Requests</h3>
+            <p>2</p>
+        </div>
+
+    </section>
+
+    <section class="access-table-section">
+        <h2>Request Records</h2>
+
+        <div class="request-table-wrapper">
+            <table class="request-table">
+                <thead>
+                    <tr>
+                        <th>Request ID</th>
+                        <th>Student Name</th>
+                        <th>Student ID</th>
+                        <th>Gate</th>
+                        <th>Estimated Exit</th>
+                        <th>Reason</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>MR001</td>
+                        <td>Rahim Ahmed</td>
+                        <td>2023001</td>
+                        <td>Main Gate</td>
+                        <td>10:30 AM</td>
+                        <td>Forgot to scan card</td>
+                        <td class="pending-status">Pending</td>
+                    </tr>
+
+                    <tr>
+                        <td>MR002</td>
+                        <td>Karim Hasan</td>
+                        <td>2023002</td>
+                        <td>North Gate</td>
+                        <td>11:00 AM</td>
+                        <td>Card scanning issue</td>
+                        <td class="approved-status">Approved</td>
+                    </tr>
+
+                    <tr>
+                        <td>MR003</td>
+                        <td>Sumaiya Akter</td>
+                        <td>2023003</td>
+                        <td>South Gate</td>
+                        <td>12:15 PM</td>
+                        <td>Forgot to scan card</td>
+                        <td class="rejected-status">Rejected</td>
+                    </tr>
+
+                    <tr>
+                        <td>MR004</td>
+                        <td>Nusrat Jahan</td>
+                        <td>2023004</td>
+                        <td>Main Gate</td>
+                        <td>01:00 PM</td>
+                        <td>Technical issue</td>
+                        <td class="pending-status">Pending</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <a href="security-dashboard.html" class="back-button">
+        Back to Security Dashboard
+    </a>
+
+</main>
+
+</body>
+</html>
