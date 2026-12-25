@@ -18,11 +18,20 @@ BEGIN
     DECLARE v_decision VARCHAR(20) DEFAULT 'DENY';
     DECLARE v_deny_reason VARCHAR(100) DEFAULT NULL;
 
-    SELECT card_id, user_id, status, current_status
-    INTO v_card_id, v_user_id, v_card_status, v_current_status
-    FROM access_cards
-    WHERE card_uid = p_card_uid
+    SELECT card_id, user_id, status
+INTO v_card_id, v_user_id, v_card_status
+FROM access_cards
+WHERE card_uid = p_card_uid
+LIMIT 1;
+
+IF v_user_id IS NOT NULL THEN
+    SELECT current_status
+    INTO v_current_status
+    FROM users
+    WHERE user_id = v_user_id
     LIMIT 1;
+END IF;
+   
 
     SELECT gate_id
     INTO v_gate_id
