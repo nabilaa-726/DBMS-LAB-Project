@@ -19,7 +19,7 @@ JOIN users u ON al.user_id = u.user_id
 LEFT JOIN students s ON u.user_id = s.user_id
 LEFT JOIN access_cards ac ON al.card_id = ac.card_id
 LEFT JOIN gates g ON al.gate_id = g.gate_id
-WHERE u.user_role = 'STUDENT';
+WHERE u.user_role = 'Student';
 
 
 CREATE OR REPLACE VIEW vw_daily_access_report AS
