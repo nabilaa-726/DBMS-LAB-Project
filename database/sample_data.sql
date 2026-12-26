@@ -1,11 +1,11 @@
 USE smart_campus_db;
 
 INSERT INTO users (full_name, email, password_hash, user_role, current_status) VALUES
-  ('Mst Israt Jahan Nabila', 'nabila@uiu.ac.bd', NULL, 'student', 'INSIDE'),
-  ('Maliha Tabassum', 'maliha@uiu.ac.bd', NULL, 'student', 'OUTSIDE'),
-  ('Rezwan Islam Malek', 'rezwan@uiu.ac.bd', NULL, 'student', 'OUTSIDE'),
-  ('Dr. Tariq Mahmud', 'tariq@uiu.ac.bd', NULL, 'staff', 'INSIDE'),
-  ('Security Officer Karim', 'security@uiu.ac.bd', NULL, 'officer', 'OUTSIDE')
+  ('Mst Israt Jahan Nabila', 'nabila@uiu.ac.bd', NULL, 'Student', 'INSIDE'),
+  ('Maliha Tabassum', 'maliha@uiu.ac.bd', NULL, 'Student', 'OUTSIDE'),
+  ('Rezwan Islam Malek', 'rezwan@uiu.ac.bd', NULL, 'Student', 'OUTSIDE'),
+  ('Dr. Tariq Mahmud', 'tariq@uiu.ac.bd', NULL, 'Staff', 'INSIDE'),
+  ('Security Officer Karim', 'security@uiu.ac.bd', NULL, 'Security', 'OUTSIDE')
 ON DUPLICATE KEY UPDATE full_name = VALUES(full_name);
 
 INSERT INTO students (user_id, student_code, department, batch) VALUES
@@ -56,9 +56,10 @@ ON DUPLICATE KEY UPDATE status = VALUES(status);
 
 INSERT INTO security_alerts (user_id, card_id, gate_id, alert_type, severity, details, resolved) VALUES
   (3, 3, 2, 'BLOCKED_CARD', 'HIGH', 'Attempted ENTRY at DBMS Lab Gate with blacklisted card', 0);
+SET @alert_id = LAST_INSERT_ID();
 
 INSERT INTO incidents (gate_id, alert_id, reported_by_user_id, title, description, status) VALUES
-  (2, 1, 5, 'Blocked Card Entry Attempt', 'Card RFID-0112430345 was denied at GATE-LAB.', 'OPEN');
+  (2, @alert_id, 5, 'Blocked Card Entry Attempt', 'Card RFID-0112430345 was denied at GATE-LAB.', 'OPEN');
 
 INSERT INTO missed_exit_requests (user_id, gate_id, estimated_exit_time, reason, status) VALUES
   (1, 3, '2026-12-24 18:15:00', 'Forgot to tap card while exiting library', 'PENDING');
