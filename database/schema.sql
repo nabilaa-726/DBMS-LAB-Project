@@ -8,8 +8,7 @@ CREATE TABLE IF NOT EXISTS users (
   full_name VARCHAR(100) NOT NULL,
   email VARCHAR(120) NOT NULL UNIQUE,
   password_hash VARCHAR(255) NULL,
-  password_hash VARCHAR(255) NULL,
-user_role ENUM('Admin', 'Student', 'Faculty', 'Staff', 'Security') NOT NULL DEFAULT 'Student',
+  user_role ENUM('Admin', 'Student', 'Faculty', 'Staff', 'Security') NOT NULL DEFAULT 'Student',
   current_status ENUM('OUTSIDE', 'INSIDE') NOT NULL DEFAULT 'OUTSIDE',
   created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
@@ -46,7 +45,6 @@ CREATE TABLE IF NOT EXISTS faculty (
     FOREIGN KEY (user_id) REFERENCES users(user_id)
     ON DELETE CASCADE
 );
-
 
 CREATE TABLE IF NOT EXISTS gates (
   gate_id INT AUTO_INCREMENT PRIMARY KEY,
@@ -234,7 +232,15 @@ CREATE TABLE IF NOT EXISTS notifications (
     ON DELETE CASCADE
 );
 
+
+DROP INDEX IF EXISTS idx_access_logs_user_time ON access_logs;
 CREATE INDEX idx_access_logs_user_time ON access_logs(user_id, scanned_at);
+
+DROP INDEX IF EXISTS idx_access_logs_gate_decision ON access_logs;
 CREATE INDEX idx_access_logs_gate_decision ON access_logs(gate_id, decision);
+
+DROP INDEX IF EXISTS idx_alerts_resolved_time ON security_alerts;
 CREATE INDEX idx_alerts_resolved_time ON security_alerts(resolved, created_at);
+
+DROP INDEX IF EXISTS idx_notifications_user_read ON notifications;
 CREATE INDEX idx_notifications_user_read ON notifications(user_id, is_read);
