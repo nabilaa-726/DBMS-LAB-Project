@@ -8,7 +8,8 @@ CREATE TABLE IF NOT EXISTS users (
   full_name VARCHAR(100) NOT NULL,
   email VARCHAR(120) NOT NULL UNIQUE,
   password_hash VARCHAR(255) NULL,
-  user_role ENUM('student', 'staff', 'officer', 'admin') NOT NULL DEFAULT 'student',
+  password_hash VARCHAR(255) NULL,
+user_role ENUM('Admin', 'Student', 'Faculty', 'Staff', 'Security') NOT NULL DEFAULT 'Student',
   current_status ENUM('OUTSIDE', 'INSIDE') NOT NULL DEFAULT 'OUTSIDE',
   created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
@@ -34,6 +35,18 @@ CREATE TABLE IF NOT EXISTS staff (
     FOREIGN KEY (user_id) REFERENCES users(user_id)
     ON DELETE CASCADE
 );
+
+CREATE TABLE IF NOT EXISTS faculty (
+  faculty_id INT AUTO_INCREMENT PRIMARY KEY,
+  user_id INT NOT NULL UNIQUE,
+  faculty_code VARCHAR(30) NOT NULL UNIQUE,
+  department VARCHAR(80) NOT NULL,
+  designation VARCHAR(80) NOT NULL,
+  CONSTRAINT fk_faculty_user
+    FOREIGN KEY (user_id) REFERENCES users(user_id)
+    ON DELETE CASCADE
+);
+
 
 CREATE TABLE IF NOT EXISTS gates (
   gate_id INT AUTO_INCREMENT PRIMARY KEY,
