@@ -61,7 +61,7 @@ BEGIN
     END IF;
 END $$
 
--
+
 DROP TRIGGER IF EXISTS trg_after_card_blocked $$
 CREATE TRIGGER trg_after_card_blocked
 AFTER UPDATE ON access_cards
