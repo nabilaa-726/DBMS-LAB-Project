@@ -231,16 +231,3 @@ CREATE TABLE IF NOT EXISTS notifications (
     FOREIGN KEY (user_id) REFERENCES users(user_id)
     ON DELETE CASCADE
 );
-
-
-DROP INDEX IF EXISTS idx_access_logs_user_time ON access_logs;
-CREATE INDEX idx_access_logs_user_time ON access_logs(user_id, scanned_at);
-
-DROP INDEX IF EXISTS idx_access_logs_gate_decision ON access_logs;
-CREATE INDEX idx_access_logs_gate_decision ON access_logs(gate_id, decision);
-
-DROP INDEX IF EXISTS idx_alerts_resolved_time ON security_alerts;
-CREATE INDEX idx_alerts_resolved_time ON security_alerts(resolved, created_at);
-
-DROP INDEX IF EXISTS idx_notifications_user_read ON notifications;
-CREATE INDEX idx_notifications_user_read ON notifications(user_id, is_read);
