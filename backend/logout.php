@@ -6,5 +6,5 @@ require_once __DIR__ . '/session.php';
 
 logoutSession();
 
-header('Location: login_test.php');
+header('Location: login.php');
 exit;

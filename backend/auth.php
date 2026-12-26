@@ -12,6 +12,19 @@ function getSupportedUserRoles(): array
     return SUPPORTED_USER_ROLES;
 }
 
+function getDashboardPageForRole(string $role): ?string
+{
+    $pages = [
+        'Admin' => 'admin_dashboard.php',
+        'Student' => 'student_dashboard.php',
+        'Faculty' => 'faculty_dashboard.php',
+        'Staff' => 'staff_dashboard.php',
+        'Security' => 'security_dashboard.php',
+    ];
+
+    return $pages[$role] ?? null;
+}
+
 function loginWithEmailAndPassword(
     PDO $pdo,
     string $email,

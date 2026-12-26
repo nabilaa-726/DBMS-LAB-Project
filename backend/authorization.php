@@ -9,8 +9,7 @@ function requireLogin(): array
     $user = getLoggedInUser();
 
     if ($user === null) {
-        http_response_code(401);
-        header('Location: login_test.php');
+        header('Location: login.php', true, 302);
         exit;
     }
 
