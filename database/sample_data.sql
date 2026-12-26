@@ -1,11 +1,11 @@
 USE smart_campus_db;
 
-INSERT INTO users (full_name, email, user_role, current_status) VALUES
-  ('Mst Israt Jahan Nabila', 'nabila@uiu.ac.bd', 'student', 'INSIDE'),
-  ('Maliha Tabassum', 'maliha@uiu.ac.bd', 'student', 'OUTSIDE'),
-  ('Rezwan Islam Malek', 'rezwan@uiu.ac.bd', 'student', 'OUTSIDE'),
-  ('Dr. Tariq Mahmud', 'tariq@uiu.ac.bd', 'staff', 'INSIDE'),
-  ('Security Officer Karim', 'security@uiu.ac.bd', 'officer', 'OUTSIDE')
+INSERT INTO users (full_name, email, password_hash, user_role, current_status) VALUES
+  ('Mst Israt Jahan Nabila', 'nabila@uiu.ac.bd', NULL, 'student', 'INSIDE'),
+  ('Maliha Tabassum', 'maliha@uiu.ac.bd', NULL, 'student', 'OUTSIDE'),
+  ('Rezwan Islam Malek', 'rezwan@uiu.ac.bd', NULL, 'student', 'OUTSIDE'),
+  ('Dr. Tariq Mahmud', 'tariq@uiu.ac.bd', NULL, 'staff', 'INSIDE'),
+  ('Security Officer Karim', 'security@uiu.ac.bd', NULL, 'officer', 'OUTSIDE')
 ON DUPLICATE KEY UPDATE full_name = VALUES(full_name);
 
 INSERT INTO students (user_id, student_code, department, batch) VALUES
