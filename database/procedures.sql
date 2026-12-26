@@ -135,34 +135,32 @@ CREATE PROCEDURE sp_approve_missed_exit (
 )
 BEGIN
     DECLARE v_user_id INT DEFAULT NULL;
-    DECLARE v_card_id INT DEFAULT NULL;
     DECLARE v_gate_id INT DEFAULT NULL;
 
-    SELECT user_id, card_id, gate_id
-    INTO v_user_id, v_card_id, v_gate_id
+    SELECT user_id, gate_id
+    INTO v_user_id, v_gate_id
     FROM missed_exit_requests
     WHERE request_id = p_request_id
     LIMIT 1;
 
     UPDATE missed_exit_requests
     SET status = 'APPROVED',
-        reviewed_by = p_officer_user_id,
+        reviewed_by_user_id = p_officer_user_id,
         reviewed_at = NOW()
     WHERE request_id = p_request_id;
 
-    IF v_card_id IS NOT NULL THEN
-        UPDATE access_cards
-        SET current_status = 'OUTSIDE',
-            last_used_at = NOW()
-        WHERE card_id = v_card_id;
+    IF v_user_id IS NOT NULL THEN
+        UPDATE users
+        SET current_status = 'OUTSIDE'
+        WHERE user_id = v_user_id;
     END IF;
 
     INSERT INTO audit_logs (
-        user_id,
-        action,
-        table_name,
-        record_id,
-        details,
+        actor_user_id,
+        action_type,
+        target_table,
+        target_id,
+        notes,
         created_at
     )
     VALUES (
@@ -170,7 +168,7 @@ BEGIN
         'APPROVE_MISSED_EXIT',
         'missed_exit_requests',
         p_request_id,
-        CONCAT('Missed-exit approved for user_id=', COALESCE(v_user_id, 0), '; card set to OUTSIDE without deleting logs'),
+        CONCAT('Missed-exit approved for user_id=', COALESCE(v_user_id, 0), '; set users.current_status to OUTSIDE'),
         NOW()
     );
 END $$
