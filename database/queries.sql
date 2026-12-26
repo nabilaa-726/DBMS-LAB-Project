@@ -9,7 +9,7 @@ GROUP BY user_role, current_status;
 SELECT
   al.log_id,
   u.full_name,
-  COALESCE(s.student_code, st.employee_code, 'N/A') AS identity_code,
+  COALESCE(s.student_code, f.faculty_code, st.employee_code, 'N/A') AS identity_code,
   ac.card_uid,
   g.gate_code,
   al.direction,
@@ -21,6 +21,7 @@ JOIN users u ON al.user_id = u.user_id
 JOIN access_cards ac ON al.card_id = ac.card_id
 JOIN gates g ON al.gate_id = g.gate_id
 LEFT JOIN students s ON u.user_id = s.user_id
+LEFT JOIN faculty f ON u.user_id = f.user_id
 LEFT JOIN staff st ON u.user_id = st.user_id
 ORDER BY al.scanned_at DESC;
 
@@ -57,10 +58,11 @@ SELECT
   u.user_id,
   u.full_name,
   u.user_role,
-  COALESCE(s.student_code, st.employee_code) AS code_no,
+  COALESCE(s.student_code, f.faculty_code, st.employee_code, 'N/A') AS identity_code,
   u.current_status
 FROM users u
 LEFT JOIN students s ON u.user_id = s.user_id
+LEFT JOIN faculty f ON u.user_id = f.user_id
 LEFT JOIN staff st ON u.user_id = st.user_id
 WHERE u.current_status = 'INSIDE';
 
