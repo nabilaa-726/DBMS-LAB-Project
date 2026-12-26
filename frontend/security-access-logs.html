@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Security Access History - Smart Campus</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header class="dashboard-header">
+    <h2>Smart Campus Access Control System</h2>
+    <h3>Security Access History</h3>
+</header>
+
+<nav class="navbar">
+    <button class="menu-button" onclick="toggleMenu()">☰</button>
+
+    <div class="menu-links" id="menuLinks">
+        <a href="index.html">Home</a>
+        <a href="security-dashboard.html">Dashboard</a>
+        <a href="security-profile.html">My Profile</a>
+        <a href="security-access-logs.html">Access History</a>
+        <a href="security-notifications.html">Notifications</a>
+        <a href="login.html">Logout</a>
+    </div>
+</nav>
+
+<main class="dashboard-container">
+
+    <h2>Campus Access Monitoring History</h2>
+    <p>Monitor entry, exit, denied access and gate activities.</p>
+
+    <section class="access-summary">
+
+        <div class="dashboard-card">
+            <h3>Total Scans</h3>
+            <p>120</p>
+        </div>
+
+        <div class="dashboard-card">
+            <h3>Successful Entries</h3>
+            <p>85</p>
+        </div>
+
+        <div class="dashboard-card">
+            <h3>Successful Exits</h3>
+            <p>25</p>
+        </div>
+
+        <div class="dashboard-card">
+            <h3>Denied Access</h3>
+            <p>10</p>
+        </div>
+
+    </section>
+
+    <section class="access-table-section">
+
+        <h2>Recent Gate Access Records</h2>
+
+        <div class="table-wrapper">
+            <table class="access-table">
+
+                <thead>
+                    <tr>
+                        <th>Log ID</th>
+                        <th>User Name</th>
+                        <th>Card ID</th>
+                        <th>Gate</th>
+                        <th>Direction</th>
+                        <th>Decision</th>
+                        <th>Date & Time</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>501</td>
+                        <td>Rahim Ahmed</td>
+                        <td>RFID001</td>
+                        <td>Main Gate</td>
+                        <td>ENTRY</td>
+                        <td class="allowed">ALLOW</td>
+                        <td>25 Dec 2026, 09:00 AM</td>
+                    </tr>
+
+                    <tr>
+                        <td>502</td>
+                        <td>Karim Hasan</td>
+                        <td>RFID101</td>
+                        <td>North Gate</td>
+                        <td>EXIT</td>
+                        <td class="allowed">ALLOW</td>
+                        <td>25 Dec 2026, 09:15 AM</td>
+                    </tr>
+
+                    <tr>
+                        <td>503</td>
+                        <td>Rahim Ahmed</td>
+                        <td>RFID001</td>
+                        <td>Main Gate</td>
+                        <td>ENTRY</td>
+                        <td class="denied">DENY</td>
+                        <td>25 Dec 2026, 09:30 AM</td>
+                    </tr>
+
+                    <tr>
+                        <td>504</td>
+                        <td>Sumaiya Akter</td>
+                        <td>RFID201</td>
+                        <td>South Gate</td>
+                        <td>ENTRY</td>
+                        <td class="allowed">ALLOW</td>
+                        <td>26 Dec 2026, 08:30 AM</td>
+                    </tr>
+                </tbody>
+
+            </table>
+        </div>
+
+    </section>
+
+</main>
+
+<script>
+function toggleMenu() {
+    document.getElementById("menuLinks").classList.toggle("show");
+}
+</script>
+
+</body>
+</html>

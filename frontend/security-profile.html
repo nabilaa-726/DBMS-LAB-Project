@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Security Profile | Smart Campus</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Smart Campus Access Control System</h1>
+        <p>Security Officer Profile</p>
+    </header>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+
+        <button class="menu-button" onclick="toggleMenu()">☰</button>
+
+        <div class="menu-links" id="menuLinks">
+            <a href="index.html">Home</a>
+            <a href="security-dashboard.html">Dashboard</a>
+            <a href="security-profile.html">My Profile</a>
+            <a href="access-logs.html">Access History</a>
+            <a href="security-notifications.html">Notifications</a>
+            <a href="login.html">Logout</a>
+        </div>
+
+    </nav>
+
+    <main class="container">
+
+        <h2>My Profile</h2>
+        <p>View your security officer account information.</p>
+
+        <!-- Personal Information -->
+        <section class="admin-management">
+
+            <h3>Personal Information</h3>
+
+            <div class="dashboard-cards">
+
+                <div class="dashboard-card">
+                    <h4>Full Name</h4>
+                    <p>Security Officer</p>
+                </div>
+
+                <div class="dashboard-card">
+                    <h4>Security ID</h4>
+                    <p>SEC-001</p>
+                </div>
+
+                <div class="dashboard-card">
+                    <h4>Email Address</h4>
+                    <p>security@smartcampus.com</p>
+                </div>
+
+                <div class="dashboard-card">
+                    <h4>Role</h4>
+                    <p>Security Officer</p>
+                </div>
+
+                <div class="dashboard-card">
+                    <h4>Account Status</h4>
+                    <p>ACTIVE</p>
+                </div>
+
+                <div class="dashboard-card">
+                    <h4>Department</h4>
+                    <p>Campus Security</p>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Navigation Menu JavaScript -->
+    <script>
+        function toggleMenu() {
+            document.getElementById("menuLinks").classList.toggle("show");
+        }
+    </script>
+
+</body>
+</html>
+

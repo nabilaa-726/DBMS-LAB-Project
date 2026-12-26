@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Notifications | Smart Campus</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Smart Campus Access Control System</h1>
+        <p>Admin Notifications</p>
+    </header>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+
+        <button class="menu-button" onclick="toggleMenu()">☰</button>
+
+        <div class="menu-links" id="menuLinks">
+            <a href="index.html">Home</a>
+            <a href="admin-dashboard.html">Dashboard</a>
+            <a href="admin-profile.html">My Profile</a>
+            <a href="access-logs.html">Access History</a>
+            <a href="admin-notifications.html">Notifications</a>
+            <a href="login.html">Logout</a>
+        </div>
+
+    </nav>
+
+    <main class="container">
+
+        <h2>Notifications</h2>
+        <p>View important system updates, security alerts and pending requests.</p>
+
+        <!-- System Notifications -->
+        <section class="admin-management">
+
+            <h3>System Notifications</h3>
+
+            <div class="dashboard-cards">
+
+                <div class="dashboard-card">
+                    <h4>New User Registered</h4>
+                    <p>A new student account has been registered in the system.</p>
+                    <small>Today</small>
+                </div>
+
+                <div class="dashboard-card">
+                    <h4>RFID Card Alert</h4>
+                    <p>An RFID card requires administrative review.</p>
+                    <small>Today</small>
+                </div>
+
+                <div class="dashboard-card">
+                    <h4>Security Alert</h4>
+                    <p>Suspicious access activity has been detected at a campus gate.</p>
+                    <small>Today</small>
+                </div>
+
+                <div class="dashboard-card">
+                    <h4>Pending Exit Request</h4>
+                    <p>A student has submitted a missed exit correction request.</p>
+                    <small>Yesterday</small>
+                </div>
+
+                <div class="dashboard-card">
+                    <h4>Visitor Request</h4>
+                    <p>A new visitor request is waiting for approval.</p>
+                    <small>Yesterday</small>
+                </div>
+
+                <div class="dashboard-card">
+                    <h4>System Update</h4>
+                    <p>Campus access records have been updated successfully.</p>
+                    <small>Yesterday</small>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Navigation Menu JavaScript -->
+    <script>
+        function toggleMenu() {
+            document.getElementById("menuLinks").classList.toggle("show");
+        }
+    </script>
+
+</body>
+</html>

@@ -6,6 +6,7 @@
     <title>Admin Dashboard | Smart Campus</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
 
     <header>
@@ -13,13 +14,33 @@
         <p>Admin Dashboard</p>
     </header>
 
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+
+        <button class="menu-button" onclick="toggleMenu()">☰</button>
+
+        <div class="menu-links" id="menuLinks">
+            <a href="index.html">Home</a>
+            <a href="admin-dashboard.html">Dashboard</a>
+            <a href="admin-profile.html">My Profile</a>
+            <a href="access-logs.html">Access History</a>
+            <a href="admin-notifications.html">Notifications</a>
+            <a href="login.html">Logout</a>
+        </div>
+
+    </nav>
+
     <main class="container">
+
         <h2>Welcome, Admin!</h2>
         <p>Manage campus access and security activities from here.</p>
 
-       <section>
+        <!-- Dashboard Overview -->
+        <section>
             <h3>Dashboard Overview</h3>
+
             <div class="dashboard-cards">
+
                 <div class="dashboard-card">
                     <h4>Total Users</h4>
                     <p>120</p>
@@ -39,69 +60,76 @@
                     <h4>Current Occupancy</h4>
                     <p>65</p>
                 </div>
+
             </div>
         </section>
-<section class="admin-management">
-    <h3>System Management</h3>
 
-    <div class="dashboard-cards">
+        <!-- System Management -->
+        <section class="admin-management">
 
-        <div class="dashboard-card">
-            <h4>User Management</h4>
-            <p>Manage Students and Staff</p>
-            <a href="user-management.html">Manage Users</a>
-        </div>
+            <h3>System Management</h3>
 
-        <div class="dashboard-card">
-            <h4>RFID Card Management</h4>
-            <p>Manage Campus Access Cards</p>
-            <a href="card-management.html">Manage Cards</a>
-        </div>
+            <div class="dashboard-cards">
 
-        <div class="dashboard-card">
-            <h4>Gate Management</h4>
-            <p>Monitor and Manage Gates</p>
-            <a href="gate-management.html">Manage Gates</a>
-        </div>
+                <div class="dashboard-card">
+                    <h4>User Management</h4>
+                    <p>Manage Students and Staff</p>
+                    <a href="user-management.html">Manage Users</a>
+                </div>
 
-        <div class="dashboard-card">
-            <h4>Visitor Management</h4>
-            <p>Manage Visitor Requests</p>
-            
-            <a href="visitor-management.html">View Visitors</a>
-        </div>
+                <div class="dashboard-card">
+                    <h4>RFID Card Management</h4>
+                    <p>Manage Campus Access Cards</p>
+                    <a href="card-management.html">Manage Cards</a>
+                </div>
 
-        <div class="dashboard-card">
-            <h4>Security Alerts</h4>
-            <p>Monitor Suspicious Activities</p>
-        
-            <a href="security-alerts.html">View Alerts</a>
-        </div>
+                <div class="dashboard-card">
+                    <h4>Gate Management</h4>
+                    <p>Monitor and Manage Gates</p>
+                    <a href="gate-management.html">Manage Gates</a>
+                </div>
 
-        <div class="dashboard-card">
-            <h4>Missed Exit Requests</h4>
-            <p>Review Student Exit Requests</p>
-    
-            <a href="missed-exit-requests.html">Review Requests</a>
-        </div>
+                <div class="dashboard-card">
+                    <h4>Visitor Management</h4>
+                    <p>Manage Visitor Requests</p>
+                    <a href="visitor-management.html">View Visitors</a>
+                </div>
 
-        <div class="dashboard-card">
-            <h4>Access Logs</h4>
-            <p>View Entry and Exit Records</p>
-        
-            <a href="access-logs.html">View Logs</a>
-        </div>
+                <div class="dashboard-card">
+                    <h4>Security Alerts</h4>
+                    <p>Monitor Suspicious Activities</p>
+                    <a href="security-alerts.html">View Alerts</a>
+                </div>
 
-        <div class="dashboard-card">
-            <h4>Reports & Analytics</h4>
-            <p>View Campus Activity Reports</p>
-            <a href="reports.html">View Reports</a>
-        </div>
+                <div class="dashboard-card">
+                    <h4>Missed Exit Requests</h4>
+                    <p>Review Student Exit Requests</p>
+                    <a href="missed-exit-requests.html">Review Requests</a>
+                </div>
 
-    </div>
-</section>
+                <div class="dashboard-card">
+                    <h4>Access Logs</h4>
+                    <p>View Entry and Exit Records</p>
+                    <a href="access-logs.html">View Logs</a>
+                </div>
+
+                <div class="dashboard-card">
+                    <h4>Reports & Analytics</h4>
+                    <p>View Campus Activity Reports</p>
+                    <a href="reports.html">View Reports</a>
+                </div>
+
+            </div>
+        </section>
 
     </main>
+
+    <!-- Navigation Menu JavaScript -->
+    <script>
+        function toggleMenu() {
+            document.getElementById("menuLinks").classList.toggle("show");
+        }
+    </script>
 
 </body>
 </html>

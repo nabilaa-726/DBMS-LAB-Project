@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Staff Access History - Smart Campus Access Control System</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        .history-container {
+            max-width: 1100px;
+            margin: 30px auto;
+            padding: 20px;
+        }
+
+        .history-card {
+            background: white;
+            padding: 25px;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+            margin-top: 20px;
+        }
+
+        .history-card h3 {
+            color: #17365d;
+            margin-top: 0;
+        }
+
+        .history-table-container {
+            width: 100%;
+            overflow-x: auto;
+            margin-top: 25px;
+            border-radius: 8px;
+        }
+
+        .history-table {
+            width: 100%;
+            border-collapse: collapse;
+            border: 2px solid #333;
+            background: white;
+            min-width: 750px;
+        }
+
+        .history-table th,
+        .history-table td {
+            border: 1px solid #999;
+            padding: 15px 12px;
+            text-align: center;
+        }
+
+        .history-table th {
+            background: #17365d;
+            color: white;
+        }
+
+        .history-table tbody tr:nth-child(even) {
+            background: #f2f5f9;
+        }
+
+        .status-in {
+            color: #16803c;
+            font-weight: bold;
+        }
+
+        .status-out {
+            color: #c0392b;
+            font-weight: bold;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 11px 20px;
+            background: #17365d;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        .back-link:hover {
+            background: #24558a;
+        }
+
+        @media (max-width: 600px) {
+            .history-card {
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Smart Campus Access Control System</h1>
+        <p>Staff Access History</p>
+    </header>
+
+    <nav class="navbar">
+
+        <button class="menu-button" onclick="toggleMenu()">☰</button>
+
+        <div class="menu-links" id="menuLinks">
+            <a href="index.html">Home</a>
+            <a href="staff-dashboard.html">Dashboard</a>
+            <a href="staff-profile.html">My Profile</a>
+            <a href="staff-access-logs.html">Access History</a>
+            <a href="staff-notifications.html">Notifications</a>
+            <a href="login.html">Logout</a>
+        </div>
+
+    </nav>
+
+    <main class="history-container">
+
+        <section class="section">
+            <h2>My Access History</h2>
+            <p>View your previous campus entry and exit records.</p>
+        </section>
+
+        <div class="history-card">
+
+            <h3>Campus Entry and Exit Records</h3>
+
+            <div class="history-table-container">
+
+                <table class="history-table">
+
+                    <thead>
+                        <tr>
+                            <th>Record ID</th>
+                            <th>Date</th>
+                            <th>Entry Time</th>
+                            <th>Exit Time</th>
+                            <th>Gate Number</th>
+                            <th>Access Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>SH001</td>
+                            <td>20-12-2026</td>
+                            <td>08:30 AM</td>
+                            <td>04:15 PM</td>
+                            <td>Gate 1</td>
+                            <td class="status-out">Completed</td>
+                        </tr>
+
+                        <tr>
+                            <td>SH002</td>
+                            <td>21-12-2026</td>
+                            <td>09:00 AM</td>
+                            <td>05:00 PM</td>
+                            <td>Gate 2</td>
+                            <td class="status-out">Completed</td>
+                        </tr>
+
+                        <tr>
+                            <td>SH003</td>
+                            <td>22-12-2026</td>
+                            <td>08:45 AM</td>
+                            <td>--</td>
+                            <td>Gate 1</td>
+                            <td class="status-in">Inside</td>
+                        </tr>
+
+                        <tr>
+                            <td>SH004</td>
+                            <td>23-12-2026</td>
+                            <td>09:15 AM</td>
+                            <td>04:30 PM</td>
+                            <td>Gate 3</td>
+                            <td class="status-out">Completed</td>
+                        </tr>
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+
+        <a class="back-link" href="staff-dashboard.html">
+            ← Back to Dashboard
+        </a>
+
+    </main>
+
+    <footer>
+        <p>DBMS Lab Project | United International University</p>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            document.getElementById("menuLinks").classList.toggle("show");
+        }
+    </script>
+
+</body>
+</html>

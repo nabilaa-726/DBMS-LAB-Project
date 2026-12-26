@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Access History - Smart Campus</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header class="dashboard-header">
+    <h2>Smart Campus Access Control System</h2>
+    <h3>Admin Access History</h3>
+</header>
+
+<nav class="navbar">
+    <button class="menu-button" onclick="toggleMenu()">☰</button>
+
+    <div class="menu-links" id="menuLinks">
+        <a href="index.html">Home</a>
+        <a href="admin-dashboard.html">Dashboard</a>
+        <a href="admin-profile.html">My Profile</a>
+        <a href="admin-access-logs.html">Access History</a>
+        <a href="admin-notifications.html">Notifications</a>
+        <a href="login.html">Logout</a>
+    </div>
+</nav>
+
+<main class="dashboard-container">
+
+    <h2>Campus Access History</h2>
+    <p>Monitor and review entry and exit records of all campus users.</p>
+
+    <section class="access-summary">
+
+        <div class="dashboard-card">
+            <h3>Total Scans</h3>
+            <p>120</p>
+        </div>
+
+        <div class="dashboard-card">
+            <h3>Successful Entries</h3>
+            <p>85</p>
+        </div>
+
+        <div class="dashboard-card">
+            <h3>Successful Exits</h3>
+            <p>25</p>
+        </div>
+
+        <div class="dashboard-card">
+            <h3>Denied Access</h3>
+            <p>10</p>
+        </div>
+
+    </section>
+
+    <section class="access-table-section">
+
+        <h2>Recent Campus Access Records</h2>
+
+        <div class="table-wrapper">
+            <table class="access-table">
+
+                <thead>
+                    <tr>
+                        <th>Log ID</th>
+                        <th>User Name</th>
+                        <th>Card ID</th>
+                        <th>Role</th>
+                        <th>Gate</th>
+                        <th>Direction</th>
+                        <th>Decision</th>
+                        <th>Date & Time</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>101</td>
+                        <td>Rahim Ahmed</td>
+                        <td>RFID001</td>
+                        <td>Student</td>
+                        <td>Main Gate</td>
+                        <td>ENTRY</td>
+                        <td class="allowed">ALLOW</td>
+                        <td>25 Dec 2026, 09:00 AM</td>
+                    </tr>
+
+                    <tr>
+                        <td>102</td>
+                        <td>Karim Hasan</td>
+                        <td>RFID002</td>
+                        <td>Faculty</td>
+                        <td>North Gate</td>
+                        <td>EXIT</td>
+                        <td class="allowed">ALLOW</td>
+                        <td>25 Dec 2026, 09:15 AM</td>
+                    </tr>
+
+                    <tr>
+                        <td>103</td>
+                        <td>Rahim Ahmed</td>
+                        <td>RFID001</td>
+                        <td>Student</td>
+                        <td>Main Gate</td>
+                        <td>ENTRY</td>
+                        <td class="denied">DENY</td>
+                        <td>25 Dec 2026, 09:30 AM</td>
+                    </tr>
+
+                    <tr>
+                        <td>104</td>
+                        <td>Sumaiya Akter</td>
+                        <td>RFID003</td>
+                        <td>Staff</td>
+                        <td>South Gate</td>
+                        <td>ENTRY</td>
+                        <td class="allowed">ALLOW</td>
+                        <td>25 Dec 2026, 10:00 AM</td>
+                    </tr>
+                </tbody>
+
+            </table>
+        </div>
+
+    </section>
+
+</main>
+
+<script>
+function toggleMenu() {
+    document.getElementById("menuLinks").classList.toggle("show");
+}
+</script>
+
+</body>
+</html>

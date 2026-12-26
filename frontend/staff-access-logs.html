@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Staff Access History - Smart Campus</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header class="dashboard-header">
+    <h2>Smart Campus Access Control System</h2>
+    <h3>Staff Access History</h3>
+</header>
+
+<nav class="navbar">
+    <button class="menu-button" onclick="toggleMenu()">☰</button>
+
+    <div class="menu-links" id="menuLinks">
+        <a href="index.html">Home</a>
+        <a href="staff-dashboard.html">Dashboard</a>
+        <a href="staff-profile.html">My Profile</a>
+        <a href="staff-access-logs.html">Access History</a>
+        <a href="staff-notifications.html">Notifications</a>
+        <a href="login.html">Logout</a>
+    </div>
+</nav>
+
+<main class="dashboard-container">
+
+    <h2>My Access History</h2>
+    <p>View your campus entry and exit records.</p>
+
+    <section class="access-summary">
+
+        <div class="dashboard-card">
+            <h3>Total Scans</h3>
+            <p>28</p>
+        </div>
+
+        <div class="dashboard-card">
+            <h3>Successful Entries</h3>
+            <p>14</p>
+        </div>
+
+        <div class="dashboard-card">
+            <h3>Successful Exits</h3>
+            <p>12</p>
+        </div>
+
+        <div class="dashboard-card">
+            <h3>Denied Access</h3>
+            <p>2</p>
+        </div>
+
+    </section>
+
+    <section class="access-table-section">
+
+        <h2>My Recent Access Records</h2>
+
+        <div class="table-wrapper">
+            <table class="access-table">
+
+                <thead>
+                    <tr>
+                        <th>Log ID</th>
+                        <th>Staff Name</th>
+                        <th>Card ID</th>
+                        <th>Gate</th>
+                        <th>Direction</th>
+                        <th>Decision</th>
+                        <th>Date & Time</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>401</td>
+                        <td>Sumaiya Akter</td>
+                        <td>RFID201</td>
+                        <td>South Gate</td>
+                        <td>ENTRY</td>
+                        <td class="allowed">ALLOW</td>
+                        <td>25 Dec 2026, 08:00 AM</td>
+                    </tr>
+
+                    <tr>
+                        <td>402</td>
+                        <td>Sumaiya Akter</td>
+                        <td>RFID201</td>
+                        <td>South Gate</td>
+                        <td>EXIT</td>
+                        <td class="allowed">ALLOW</td>
+                        <td>25 Dec 2026, 04:30 PM</td>
+                    </tr>
+
+                    <tr>
+                        <td>403</td>
+                        <td>Sumaiya Akter</td>
+                        <td>RFID201</td>
+                        <td>Main Gate</td>
+                        <td>ENTRY</td>
+                        <td class="denied">DENY</td>
+                        <td>26 Dec 2026, 08:15 AM</td>
+                    </tr>
+
+                    <tr>
+                        <td>404</td>
+                        <td>Sumaiya Akter</td>
+                        <td>RFID201</td>
+                        <td>South Gate</td>
+                        <td>ENTRY</td>
+                        <td class="allowed">ALLOW</td>
+                        <td>26 Dec 2026, 08:30 AM</td>
+                    </tr>
+                </tbody>
+
+            </table>
+        </div>
+
+    </section>
+
+</main>
+
+<script>
+function toggleMenu() {
+    document.getElementById("menuLinks").classList.toggle("show");
+}
+</script>
+
+</body>
+</html>

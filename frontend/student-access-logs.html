@@ -3,48 +3,66 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Access Logs - Smart Campus</title>
+    <title>Student Access History - Smart Campus</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
 
 <header class="dashboard-header">
     <h2>Smart Campus Access Control System</h2>
-    <h3>Access Logs</h3>
+    <h3>Student Access History</h3>
 </header>
+
+<nav class="navbar">
+    <button class="menu-button" onclick="toggleMenu()">☰</button>
+
+    <div class="menu-links" id="menuLinks">
+        <a href="index.html">Home</a>
+        <a href="student-dashboard.html">Dashboard</a>
+        <a href="student-profile.html">My Profile</a>
+        <a href="student-access-logs.html">Access History</a>
+        <a href="student-notifications.html">Notifications</a>
+        <a href="login.html">Logout</a>
+    </div>
+</nav>
 
 <main class="dashboard-container">
 
-    <h2>Access History</h2>
-    <p>View and monitor student and staff entry and exit records.</p>
+    <h2>My Access History</h2>
+    <p>View your campus entry and exit records.</p>
 
     <section class="access-summary">
+
         <div class="dashboard-card">
             <h3>Total Scans</h3>
-            <p>120</p>
+            <p>20</p>
         </div>
 
         <div class="dashboard-card">
             <h3>Successful Entries</h3>
-            <p>85</p>
+            <p>10</p>
         </div>
 
         <div class="dashboard-card">
             <h3>Successful Exits</h3>
-            <p>25</p>
+            <p>8</p>
         </div>
 
         <div class="dashboard-card">
             <h3>Denied Access</h3>
-            <p>10</p>
+            <p>2</p>
         </div>
+
     </section>
 
     <section class="access-table-section">
-        <h2>Recent Access Records</h2>
+
+        <h2>My Recent Access Records</h2>
 
         <div class="table-wrapper">
             <table class="access-table">
+
                 <thead>
                     <tr>
                         <th>Log ID</th>
@@ -59,7 +77,7 @@
 
                 <tbody>
                     <tr>
-                        <td>101</td>
+                        <td>201</td>
                         <td>Rahim Ahmed</td>
                         <td>RFID001</td>
                         <td>Main Gate</td>
@@ -69,42 +87,48 @@
                     </tr>
 
                     <tr>
-                        <td>102</td>
-                        <td>Karim Hasan</td>
-                        <td>RFID002</td>
-                        <td>North Gate</td>
+                        <td>202</td>
+                        <td>Rahim Ahmed</td>
+                        <td>RFID001</td>
+                        <td>Main Gate</td>
                         <td>EXIT</td>
                         <td class="allowed">ALLOW</td>
-                        <td>25 Dec 2026, 09:15 AM</td>
+                        <td>25 Dec 2026, 01:00 PM</td>
                     </tr>
 
                     <tr>
-                        <td>103</td>
+                        <td>203</td>
+                        <td>Rahim Ahmed</td>
+                        <td>RFID001</td>
+                        <td>North Gate</td>
+                        <td>ENTRY</td>
+                        <td class="denied">DENY</td>
+                        <td>25 Dec 2026, 02:00 PM</td>
+                    </tr>
+
+                    <tr>
+                        <td>204</td>
                         <td>Rahim Ahmed</td>
                         <td>RFID001</td>
                         <td>Main Gate</td>
                         <td>ENTRY</td>
-                        <td class="denied">DENY</td>
-                        <td>25 Dec 2026, 09:30 AM</td>
-                    </tr>
-
-                    <tr>
-                        <td>104</td>
-                        <td>Sumaiya Akter</td>
-                        <td>RFID003</td>
-                        <td>South Gate</td>
-                        <td>ENTRY</td>
                         <td class="allowed">ALLOW</td>
-                        <td>25 Dec 2026, 10:00 AM</td>
+                        <td>26 Dec 2026, 09:00 AM</td>
                     </tr>
                 </tbody>
+
             </table>
         </div>
+
     </section>
 
-    <a href="security-dashboard.html" class="back-button">Back to Security Dashboard</a>
-
 </main>
+
+<script>
+function toggleMenu() {
+    document.getElementById("menuLinks").classList.toggle("show");
+}
+</script>
 
 </body>
 </html>

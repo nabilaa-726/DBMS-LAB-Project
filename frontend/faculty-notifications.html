@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faculty Notifications</title>
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        .notification {
+            background: white;
+            border: 1px solid #ccc;
+            border-left: 5px solid #17365d;
+            padding: 18px;
+            margin: 15px 0;
+            border-radius: 6px;
+        }
+
+        .notification h3 {
+            margin-top: 0;
+        }
+
+        .notification small {
+            color: #666;
+        }
+
+        .notification a {
+            display: inline-block;
+            margin-top: 12px;
+            color: #17365d;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .notification a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Smart Campus Access Control System</h1>
+        <p>Faculty Notifications</p>
+    </header>
+
+    <nav class="navbar">
+        <button class="menu-button" onclick="toggleMenu()">☰</button>
+
+        <div class="menu-links" id="menuLinks">
+            <a href="index.html">Home</a>
+            <a href="faculty-dashboard.html">Dashboard</a>
+            <a href="faculty-profile.html">My Profile</a>
+            <a href="faculty-access-history.html">Access History</a>
+            <a href="faculty-notifications.html">Notifications</a>
+            <a href="login.html">Logout</a>
+        </div>
+    </nav>
+
+    <div class="container">
+
+        <div class="section">
+            <h2>My Notifications</h2>
+            <p>View your latest campus access updates and alerts.</p>
+        </div>
+
+        <div class="section">
+
+            <div class="notification">
+                <h3>Access Granted</h3>
+                <p>Your campus entry has been successfully recorded.</p>
+                <small>24 December 2026 | 08:30 AM</small>
+                <br>
+                <a href="faculty-access-history.html">View Access History →</a>
+            </div>
+
+            <div class="notification">
+                <h3>RFID Card Reminder</h3>
+                <p>Please carry your assigned RFID card when entering campus.</p>
+                <small>25 December 2026 | 09:00 AM</small>
+                <br>
+                <a href="faculty-profile.html">View Profile →</a>
+            </div>
+
+            <div class="notification">
+                <h3>Access History Updated</h3>
+                <p>Your latest campus access record has been updated.</p>
+                <small>26 December 2026 | 03:30 PM</small>
+                <br>
+                <a href="faculty-access-history.html">View Access History →</a>
+            </div>
+
+        </div>
+
+        <a href="faculty-dashboard.html">Back to Dashboard</a>
+
+    </div>
+
+    <footer>
+        <p>DBMS Lab Project | United International University</p>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            document.getElementById("menuLinks").classList.toggle("show");
+        }
+    </script>
+
+</body>
+</html>

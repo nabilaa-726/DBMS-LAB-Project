@@ -1,82 +1,191 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Login - Smart Campus Access Control System</title>
-
+    <title>Access History - Smart Campus</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
 
-    <header>
-        <h1>Smart Campus Access Control System</h1>
-        <p>University Security and Access Management System</p>
-    </header>
-   
+<header class="dashboard-header">
+    <h2>Smart Campus Access Control System</h2>
+    <h3>Access History</h3>
+</header>
 
 <nav class="navbar">
     <button class="menu-button" onclick="toggleMenu()">☰</button>
 
     <div class="menu-links" id="menuLinks">
         <a href="index.html">Home</a>
-        <a href="about.html">About Us</a>
-        <a href="features.html">Features</a>
-        <a href="contact.html">Contact & Support</a>
-        <a href="login.html">Access Portal</a>
+        <a id="dashboardLink" href="#">Dashboard</a>
+        <a id="profileLink" href="#">My Profile</a>
+        <a href="access-logs.html">Access History</a>
+        <a id="notificationLink" href="#">Notifications</a>
+        <a href="login.html" onclick="logout()">Logout</a>
     </div>
 </nav>
 
-    <div class="container">
+<main class="dashboard-container">
 
-        <div class="section login-section">
+    <h2>Access History</h2>
+    <p>View and monitor entry and exit records.</p>
 
-            <h2>Login to Your Account</h2>
+    <section class="access-summary">
 
-            <p>Access your account securely</p>
-
-            <form>
-
-                <label for="username">Username</label>
-                <input type="text" id="username"
-                    placeholder="Enter your username" required>
-
-                <label for="role">Login As</label>
-
-                <select id="role" required>
-                    <option value="" selected disabled>Select Your Role</option>
-                    <option value="admin">Admin</option>
-                    <option value="student">Student</option>
-                    <option value="security">Security Officer</option>
-                </select>
-
-                <label for="password">Password</label>
-                <input type="password" id="password"
-                    placeholder="Enter your password" required>
-
-                <button type="submit">Login</button>
-
-                <p class="forgot-password">
-                    <a href="#">Forgot Password?</a>
-                </p>
-
-            </form>
-
+        <div class="dashboard-card">
+            <h3>Total Scans</h3>
+            <p>120</p>
         </div>
 
-    </div>
+        <div class="dashboard-card">
+            <h3>Successful Entries</h3>
+            <p>85</p>
+        </div>
 
-    <footer>
-        <p>DBMS Lab Project | United International University</p>
-    </footer>
+        <div class="dashboard-card">
+            <h3>Successful Exits</h3>
+            <p>25</p>
+        </div>
 
-    <script>
+        <div class="dashboard-card">
+            <h3>Denied Access</h3>
+            <p>10</p>
+        </div>
+
+    </section>
+
+    <section class="access-table-section">
+
+        <h2>Recent Access Records</h2>
+
+        <div class="table-wrapper">
+            <table class="access-table">
+
+                <thead>
+                    <tr>
+                        <th>Log ID</th>
+                        <th>Name</th>
+                        <th>Card ID</th>
+                        <th>Gate</th>
+                        <th>Direction</th>
+                        <th>Decision</th>
+                        <th>Date & Time</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>101</td>
+                        <td>Rahim Ahmed</td>
+                        <td>RFID001</td>
+                        <td>Main Gate</td>
+                        <td>ENTRY</td>
+                        <td class="allowed">ALLOW</td>
+                        <td>25 Dec 2026, 09:00 AM</td>
+                    </tr>
+
+                    <tr>
+                        <td>102</td>
+                        <td>Karim Hasan</td>
+                        <td>RFID002</td>
+                        <td>North Gate</td>
+                        <td>EXIT</td>
+                        <td class="allowed">ALLOW</td>
+                        <td>25 Dec 2026, 09:15 AM</td>
+                    </tr>
+
+                    <tr>
+                        <td>103</td>
+                        <td>Rahim Ahmed</td>
+                        <td>RFID001</td>
+                        <td>Main Gate</td>
+                        <td>ENTRY</td>
+                        <td class="denied">DENY</td>
+                        <td>25 Dec 2026, 09:30 AM</td>
+                    </tr>
+
+                    <tr>
+                        <td>104</td>
+                        <td>Sumaiya Akter</td>
+                        <td>RFID003</td>
+                        <td>South Gate</td>
+                        <td>ENTRY</td>
+                        <td class="allowed">ALLOW</td>
+                        <td>25 Dec 2026, 10:00 AM</td>
+                    </tr>
+                </tbody>
+
+            </table>
+        </div>
+
+    </section>
+
+</main>
+
+<script>
+
 function toggleMenu() {
     document.getElementById("menuLinks").classList.toggle("show");
 }
+
+const role = localStorage.getItem("userRole");
+
+const rolePages = {
+    admin: {
+        dashboard: "admin-dashboard.html",
+        profile: "admin-profile.html",
+        notifications: "admin-notifications.html"
+    },
+
+    student: {
+        dashboard: "student-dashboard.html",
+        profile: "student-profile.html",
+        notifications: "student-notifications.html"
+    },
+
+    faculty: {
+        dashboard: "faculty-dashboard.html",
+        profile: "faculty-profile.html",
+        notifications: "faculty-notifications.html"
+    },
+
+    staff: {
+        dashboard: "staff-dashboard.html",
+        profile: "staff-profile.html",
+        notifications: "staff-notifications.html"
+    },
+
+    security: {
+        dashboard: "security-dashboard.html",
+        profile: "security-profile.html",
+        notifications: "security-notifications.html"
+    }
+};
+
+if (role && rolePages[role]) {
+
+    document.getElementById("dashboardLink").href =
+        rolePages[role].dashboard;
+
+    document.getElementById("profileLink").href =
+        rolePages[role].profile;
+
+    document.getElementById("notificationLink").href =
+        rolePages[role].notifications;
+
+} else {
+
+    alert("Please login first.");
+    window.location.href = "login.html";
+
+}
+
+function logout() {
+    localStorage.removeItem("userRole");
+}
+
 </script>
 
 </body>
